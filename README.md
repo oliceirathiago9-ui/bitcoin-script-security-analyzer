@@ -16,9 +16,9 @@ Aplicativo educacional de **auditoria passiva de transações Bitcoin**, desenvo
 
 ## Captura de tela
 
-<img width="4032" height="1041" alt="image" src="https://github.com/user-attachments/assets/5550bc4e-0cd5-4316-864d-3c7d2ec0547a" />
+## Captura de tela
 
-
+![Interface do Bitcoin Script Security Analyzer 6.1](docs/screenshot.png)
 
 ## Instalação e execução
 
