@@ -14,7 +14,6 @@ Aplicativo educacional de **auditoria passiva de transações Bitcoin**, desenvo
 - Gráficos de distribuição, filtros, modo escuro e detalhes dos registros.
 - Exportação CSV e relatório HTML, imprimível como PDF pelo navegador.
 
-## Captura de tela
 
 ## Captura de tela
 
