@@ -18,7 +18,8 @@ Aplicativo educacional de **auditoria passiva de transações Bitcoin**, desenvo
 
 Adicione uma imagem do aplicativo em `docs/screenshot.png` e descomente a linha abaixo:
 
-<!-- ![Dashboard do Bitcoin Script Security Analyzer](docs/screenshot.png) -->
+<img width="4032" height="220" alt="image" src="https://github.com/user-attachments/assets/3905b8fa-c2e0-4367-bd2a-fd74fc8f792f" />
+
 
 ## Instalação e execução
 
