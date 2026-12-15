@@ -16,9 +16,8 @@ Aplicativo educacional de **auditoria passiva de transações Bitcoin**, desenvo
 
 ## Captura de tela
 
-Adicione uma imagem do aplicativo em `docs/screenshot.png` e descomente a linha abaixo:
+<img width="4032" height="1041" alt="image" src="https://github.com/user-attachments/assets/5550bc4e-0cd5-4316-864d-3c7d2ec0547a" />
 
-<img width="4032" height="220" alt="image" src="https://github.com/user-attachments/assets/3905b8fa-c2e0-4367-bd2a-fd74fc8f792f" />
 
 
 ## Instalação e execução
